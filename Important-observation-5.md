@@ -3,4 +3,4 @@
 
 ![](http://www.hbarber.com/rotators/images/Dual%20Surf%20Rake%20Beach%20Cleaner%20Dump.jpg)
 
-                                     Fig.7 Huge beach cleaning machines.  
+                                     Fig.7 Huge beach cleaning machines[9].  
