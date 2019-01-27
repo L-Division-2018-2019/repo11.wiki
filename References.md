@@ -13,4 +13,7 @@
 
 [7]. (https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwLYiVUozPrnv85wD51JNxMUSj2GWgovoUClBw4G1GPsgB6qzx) 
 
-[8].
+[8]. (http://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle.jpg)
+
+[9]. 
+
