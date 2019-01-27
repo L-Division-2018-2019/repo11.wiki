@@ -9,4 +9,6 @@
 
 [5]. https://cdn-blog.adafruit.com/uploads/2016/10/RobotMissionsHero-e1476666044696.jpg)
 
-[6]. 
+[6]. https://i.ytimg.com/vi/S-mlmCVlXGM/maxresdefault.jpg)  
+
+[7]. 
