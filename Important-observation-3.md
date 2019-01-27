@@ -3,4 +3,4 @@
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwLYiVUozPrnv85wD51JNxMUSj2GWgovoUClBw4G1GPsgB6qzx) 
 
-                       fig.5 Man handelling tool.   
+                       fig.5 Man handelling tool[7].   
