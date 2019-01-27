@@ -1,5 +1,5 @@
 ## Beach cleaning machine:
-A beach cleaning machine comprises a motorised vehicle having a receptacle and a compactor for compressing material in the receptacle and a collection litter into the receptacle, the collection device.
+A beach cleaning machine comprises a motorised vehicle having a receptacle and a compactor for compressing material in the receptacle and a collection litter into the receptacle, the collection device[3].
 
 ## Components and sub components:
 Electronic materials
