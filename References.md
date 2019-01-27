@@ -11,4 +11,6 @@
 
 [6]. https://i.ytimg.com/vi/S-mlmCVlXGM/maxresdefault.jpg)  
 
-[7]. 
+[7]. (https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwLYiVUozPrnv85wD51JNxMUSj2GWgovoUClBw4G1GPsgB6qzx) 
+
+[8].
