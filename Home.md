@@ -6,6 +6,13 @@ Engineering exploration is one of the most creative course, it all begins with g
 Abstract
 A beach cleaner vehicle is drawn across sand.A scraper blade shaves a layer of sand and debris from the sand surface.A continuous conveyor transports the sand and debris over sifter bars within the chassis of the beach cleaner.A foraminous sifter bars within the chassis of the beach cleaner.A foraminous sifter separates debris and permits sand to fall back to the beach.The sifting process is enhanced by a system adapted to vibrate the foraminous sifter during operation of the beach cleaner.Debris is deposited in a trash basket which is hydraulically dumped[1].
 
+
+## Information about the existing beach cleaning products
+There are many products related to beach cleaning, everyone of them has the unique designs related to the usage,area and need.There are many beach cleaning products such as Walk-behind beach cleaner,Tractor attached beach cleaner,raking beach cleaner and a tractor-pulled beach cleaner.There is a common mechanism behind all the beach cleaning machines, a sand cleaning machine,beach cleaner is a vehicle that drags a raking or sifting device over beach sand to remove rubbish and other foreign matter.They are manually self-pulled vehicles on tracks or wheels or pulled by quad-bike or tractor. Beach cleaning machines work by collecting sand by way of a scoop or drag mechanism and then raking of sifting anything large enough to be considered foreign matter,stones,litter and other items[1].
+
+## Existing solutions for beach cleaning 
+The present beach cleaning machine discretely lifts debris off the surface of sandy beaches.As the apparatus moves forward over the beach surface the drum rotates in opposite direction.The rotation of the drum compresses non rigid projections which press against the sand surface.As the drum further rotates,the debris left scattered is filled in, along with that in hauls some amount of sand and water with it in the drum.
+Another existing solution is of the hand beach cleaning tool with which we can move it with our own will and clean the beach[2].       
            
 
 
