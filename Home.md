@@ -14,6 +14,12 @@ There are many products related to beach cleaning, everyone of them has the uniq
 The present beach cleaning machine discretely lifts debris off the surface of sandy beaches.As the apparatus moves forward over the beach surface the drum rotates in opposite direction.The rotation of the drum compresses non rigid projections which press against the sand surface.As the drum further rotates,the debris left scattered is filled in, along with that in hauls some amount of sand and water with it in the drum.
 Another existing solution is of the hand beach cleaning tool with which we can move it with our own will and clean the beach[2].       
            
+## Direct solutions 
+### 1) Creating a beach cleaning model
+A beach cleaning machine comprises a motorised vehicle having receptacle and a compactor for compressing material in the receptacle and a collection device for collecting litter into the receptacle,the collection device.Which is controlled with the help of bluetooth(i.e remote controlled)[3].
+                            ![](https://i.ytimg.com/vi/tiD65VBrrRM/maxresdefault.jpg)
+
+                                        Fig.1 Beach cleaning machine[3].
 
 
    
