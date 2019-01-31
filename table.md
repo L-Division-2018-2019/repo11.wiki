@@ -1,3 +1,6 @@
-a|b
--|-
-c|d
+Sl.nor|electronic components|mechanical components|mechanism involved|links
+-|-|-|-|-
+
+
+
+
