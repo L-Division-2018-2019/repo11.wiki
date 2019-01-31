@@ -21,43 +21,60 @@ A beach cleaning machine comprises a motorised vehicle having receptacle and a c
 
                                         Fig.1 Beach cleaning machine[3].
 
+Here this system shown is a 4 wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning mechanism.chain and the sprocket based system transmits the power from the electrical motors to the wheels.The system is driven by a micro controller powered circuitry PCB.Another PCB consists of directional push buttons used to transmit directional commands through rf. The receiver circuit receives the commands and the microprocessor processes these commands to drive the motor as well as the lifter mechanism motor accordingly.The lifter mechanism consists of a chain sprocket arrangement to drive the garbage lifter.
+
+Collectively these three motors can be wirelessly driven by a radio frequency based Remote control.Cleaning mechanism of this beach cleaner is also equipped with a wire mesh,which separates the beach sand from the garbage.    
+
 ## 2) Man handling tool
 The man handling tool is totally man dependent,whenever a person drags it it will collect all litter in it and will leave out the sand and water which has not to be taken.It is long lasting when compared to other devices, by making it RF controlled we can make it more easier to handle.
             ![](https://img1.wsimg.com/isteam/ip/25346714-bc24-412a-8d7c-f78793d55916/d09bf64f-31a8-4c5c-ba43-4eb9cddf4d14.JPG/:/cr=t:25.36%25,l:0%25,w:100%25,h:66.67%25/rs=w:1136,h:568,cg:true)
 
                     Fig.2 Man handling beach cleaning tool[4].
 
+This man handeling tool consists of mesh designed chamber which is porous in nature and contains the rod to hold it and drag it on the surface of the sand ,contains wheels also which will help us to drag the tool easily on the sand surface. When we drag it on the sand surface it picks up all the garbage present on the surface of sand and leaves back the sand which has got into it, it can be used for underwater cleaning also as its porous in nature it will leave back water sand and tiny materials which are not to be picked.
+
 ## Beach cleaning machine:
 A beach cleaning machine comprises a motorised vehicle having a receptacle and a compactor for compressing material in the receptacle and a collection litter into the receptacle, the collection device[3].
 
 ## Components and sub components:
-Electronic materials
 1) 2 DC motors 
 2) Relay
-3) Audino
-4) DC motor
- 
-Mechanical materials
-1) Acrylic sheets or metal sheets
-2) Bluetooth
-3) Wires,screws and wheels
-4) Conveyor belts 
+3) Arduino
+4) Mounts 
+5) Bluetooth
+6) Wires,screws and wheels
+7) Chains and connecting rods
+8) Shaft and sprockets 
+9) Bearing and filter
 
 ## Working of the components
-### Conveyor belt
-It will help to rotate the mesh with the help of wheels to collect the garbage and make it fall in the trash bag associated with it.
+### DC motor
+ A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.The most common types rely on the forces produced by the magnetic fields.Nearly all types of DC motors have same internal mechanism.either electromechanical or electronic,to periodically change the direction of current flow in part of the motor.
+A DC motors speed can be controlled over a wide range,using either a variable supply voltage or by changing the strength of current in its field winding's.The lightweight brushed DC motor used for portable power tools and appliances.
 
-### DC motors 
-one is helpful in rotating the wheels and another one will help the movement of the conveyor belts.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Electric_motor_cycle_2.png/300px-Electric_motor_cycle_2.png) 
+
+                                     Fig.
 
 ### Relay
-It is useful to change the direction of motion either front or back.
+Relays are the switches that open and close circuits electromechanically or electronically.Relays control one electrical circuit by opening and closing contacts in another circuit.When relay contact is normally open(NO),there is an open contact when the relay is not energized.When a relay contact is normally closed(NC),there is a closed contact when the relay is not energized.Relays are generally used to switch smaller currents in a control circuit and do not usually control power consuming devices except for small motors and solenoids that draw low amps. 
 
-### Audino
-The necessary chip required to control the working of the machine which should be connected to the bluetooth for the movement of the machine.
+https://www.galco.com/images/moreinfo/relay_diagram.gif
 
-### Acrylic sheets or metal sheets
-Very much required for the device formation.  
+                      
+    Fig.
+
+### Arduino
+Arduino is used for building electronics projects. Arduino consists of both a physical programmable circuit board(often referred to as a micro controller) and a piece of software,or IDE(integrated Development Environment)that runs on your computer ,used to write and upload code to the physical board.
+
+Main IC is the brain of our arduino. we need to know the IC type before uploading any new program onto it.with some simple code, arduino can control and interact with a wide variety of sensors-things that can measure light ,temperature,degree of flex ,pressure,proximity,acceleration,radioactivity,humidity,barometric,pressure.An arduino has the capability of handling USB directly,code libraries are available which allow the board to emulate a computer keyboard,mouse and etc,as it has the micro controller with built-in USB.
+
+ https://cdn.sparkfun.com/assets/9/1/e/4/8/515b4656ce395f8a38000000.png
+
+                  
+          Fig.
+
+###
 
 ## Observation
 1) By looking at the picture we can see that we can use simple toy mechanisms to build a new model of greater innovation and the technique used for the toy to move through electronic gadgets, and remote control mechanism. 
