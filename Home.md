@@ -174,4 +174,4 @@ Rotary bearings hold rotating components such as shafts or axles within mechanic
 
 [22]. (https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Ball_Bearing2.jpg/330px-Ball_Bearing2.jpg)
 
-
+[23].Table.1 Information collected from various resources.
