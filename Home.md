@@ -21,9 +21,9 @@ A beach cleaning machine comprises a motorised vehicle having receptacle and a c
 
                                         Fig.1 Beach cleaning machine[3].
 
-Here this system shown is a 4 wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning mechanism.chain and the sprocket based system transmits the power from the electrical motors to the wheels.The system is driven by a micro controller powered circuitry PCB.Another PCB consists of directional push buttons used to transmit directional commands through rf. The receiver circuit receives the commands and the microprocessor processes these commands to drive the motor as well as the lifter mechanism motor accordingly.The lifter mechanism consists of a chain sprocket arrangement to drive the garbage lifter.
+Here this system shown is a 4 wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning mechanism.chain and the sprocket based system transmits the power from the electrical motors to the wheels.The system is driven by a micro controller powered circuitry PCB.Another PCB consists of directional push buttons used to transmit directional commands through rf. The receiver circuit receives the commands and the microprocessor processes these commands to drive the motor as well as the lifter mechanism motor accordingly.The lifter mechanism consists of a chain sprocket arrangement to drive the garbage lifter[10].
 
-Collectively these three motors can be wirelessly driven by a radio frequency based Remote control.Cleaning mechanism of this beach cleaner is also equipped with a wire mesh,which separates the beach sand from the garbage.    
+Collectively these three motors can be wirelessly driven by a radio frequency based Remote control.Cleaning mechanism of this beach cleaner is also equipped with a wire mesh,which separates the beach sand from the garbage[10].    
 
 ## 2) Man handling tool
 The man handling tool is totally man dependent,whenever a person drags it it will collect all litter in it and will leave out the sand and water which has not to be taken.It is long lasting when compared to other devices, by making it RF controlled we can make it more easier to handle.
@@ -49,49 +49,70 @@ A beach cleaning machine comprises a motorised vehicle having a receptacle and a
 
 ## Working of the components
 ### DC motor
- A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.The most common types rely on the forces produced by the magnetic fields.Nearly all types of DC motors have same internal mechanism.either electromechanical or electronic,to periodically change the direction of current flow in part of the motor.
-A DC motors speed can be controlled over a wide range,using either a variable supply voltage or by changing the strength of current in its field winding's.The lightweight brushed DC motor used for portable power tools and appliances.
+ A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.The most common types rely on the forces produced by the magnetic fields.Nearly all types of DC motors have same internal mechanism.either electromechanical or electronic,to periodically change the direction of current flow in part of the motor[11].
+A DC motors speed can be controlled over a wide range,using either a variable supply voltage or by changing the strength of current in its field winding's.The lightweight brushed DC motor used for portable power tools and appliances[11].
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Electric_motor_cycle_2.png/300px-Electric_motor_cycle_2.png) 
 
-                                     Fig.
+                                     Fig.8 DC motor[17]
 
 ### Relay
-Relays are the switches that open and close circuits electromechanically or electronically.Relays control one electrical circuit by opening and closing contacts in another circuit.When relay contact is normally open(NO),there is an open contact when the relay is not energized.When a relay contact is normally closed(NC),there is a closed contact when the relay is not energized.Relays are generally used to switch smaller currents in a control circuit and do not usually control power consuming devices except for small motors and solenoids that draw low amps. 
+Relays are the switches that open and close circuits electromechanically or electronically.Relays control one electrical circuit by opening and closing contacts in another circuit.When relay contact is normally open(NO),there is an open contact when the relay is not energized.When a relay contact is normally closed(NC),there is a closed contact when the relay is not energized.Relays are generally used to switch smaller currents in a control circuit and do not usually control power consuming devices except for small motors and solenoids that draw low amps[12]. 
 
-https://www.galco.com/images/moreinfo/relay_diagram.gif
+![](https://www.galco.com/images/moreinfo/relay_diagram.gif)
 
                       
-    Fig.
+                                      Fig.9 Relay[18]
 
 ### Arduino
-Arduino is used for building electronics projects. Arduino consists of both a physical programmable circuit board(often referred to as a micro controller) and a piece of software,or IDE(integrated Development Environment)that runs on your computer ,used to write and upload code to the physical board.
+Arduino is used for building electronics projects. Arduino consists of both a physical programmable circuit board(often referred to as a micro controller) and a piece of software,or IDE(integrated Development Environment)that runs on your computer ,used to write and upload code to the physical board[13].
 
-Main IC is the brain of our arduino. we need to know the IC type before uploading any new program onto it.with some simple code, arduino can control and interact with a wide variety of sensors-things that can measure light ,temperature,degree of flex ,pressure,proximity,acceleration,radioactivity,humidity,barometric,pressure.An arduino has the capability of handling USB directly,code libraries are available which allow the board to emulate a computer keyboard,mouse and etc,as it has the micro controller with built-in USB.
+Main IC is the brain of our arduino. we need to know the IC type before uploading any new program onto it.with some simple code, arduino can control and interact with a wide variety of sensors-things that can measure light ,temperature,degree of flex ,pressure,proximity,acceleration,radioactivity,humidity,barometric,pressure.An arduino has the capability of handling USB directly,code libraries are available which allow the board to emulate a computer keyboard,mouse and etc,as it has the micro controller with built-in USB[13].
 
- https://cdn.sparkfun.com/assets/9/1/e/4/8/515b4656ce395f8a38000000.png
+ ![](https://cdn.sparkfun.com/assets/9/1/e/4/8/515b4656ce395f8a38000000.png)
 
                   
-          Fig.
+                                          Fig.10 Arduino[19]
 
-###
+### Bluetooth
 
+Bluetooth Controlled Robotics involves the operation of Robots in accordance with the signals sent from a smart phone using an Android Application and Bluetooth Communication. In the Bluetooth Based Robotics Workshop, serial programming of the Microcontrollers is an integral part. The workshop helps participants understand the concepts and use of accelerometer sensor, microcontrollers, and microcontroller programming in Bluetooth Controlled Robot designing[14].
+
+![](http://suastechsolutions.com/wp-content/uploads/2017/10/Bluetooth-Versus-Bluetooth-Smart_BluetoothDevices.png)
+
+                                       Fig.11 Bluetooth[20]
+
+### Shaft and sprockets
+
+A sprocket is a profiled wheel with teeth, or cogs,that mesh with a chain, track or other perforated or indented material.The name 'sprocket' applies generally to any wheel upon which radial projections engage a chain passing over it. It is distinguished from a gear in that sprockets are never meshed together directly, and differs from a pulley in that sprockets have teeth and pulleys are smooth[15].
+
+ Sprockets and chains are also used for power transmission from one shaft to another where slippage is not admissible, sprocket chains being used instead of belts or ropes and sprocket-wheels instead of pulleys. They can be run at high speed and some forms of chain are so constructed as to be noiseless even at high speed[15].
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Sprocket16.png/330px-Sprocket16.png)
+
+                              Fig.12 sprockets[21].
+### Bearings
+
+A bearing is a machine element that constrains relative motion to only the desired motion, and reduces friction between moving parts. The design of the bearing may, for example, provide for free linear movement of the moving part or for free rotation around a fixed axis; or, it may prevent a motion by controlling the vectors of normal forces that bear on the moving parts. Most bearings facilitate the desired motion by minimizing friction. Bearings are classified broadly according to the type of operation, the motions allowed, or to the directions of the loads (forces) applied to the parts[16].
+
+Rotary bearings hold rotating components such as shafts or axles within mechanical systems, and transfer axial and radial loads from the source of the load to the structure supporting it. The simplest form of bearing, the plain bearing, consists of a shaft rotating in a hole. Lubrication is often used to reduce friction. In the ball bearing and roller bearing, to prevent sliding friction, rolling elements such as rollers or balls with a circular cross-section are located between the races or journals of the bearing assembly. A wide variety of bearing designs exists to allow the demands of the application to be correctly met for maximum efficiency, reliability, durability and performance[16].
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Ball_Bearing2.jpg/330px-Ball_Bearing2.jpg)
+
+                                        Fig.13 Ball Bearing[22]
 ## Observation
 1) By looking at the picture we can see that we can use simple toy mechanisms to build a new model of greater innovation and the technique used for the toy to move through electronic gadgets, and remote control mechanism. 
 ![](https://cdn-blog.adafruit.com/uploads/2016/10/RobotMissionsHero-e1476666044696.jpg)
 
                               Fig.3 Robotic toy mechanism[5].
 
-## Observation
+
 2) Using the robotic and coding technique,which has the capability of sensing only the trash material in the surroundings but not the litter materials which can be achieved by coding.
                    ![](https://i.ytimg.com/vi/S-mlmCVlXGM/maxresdefault.jpg)  
 
-                                Fig.4 Robotic and coding mechanism[6].
-
-
+                                Fig.4 Robotic and coding mechanism
 
  
-      ## Observation 
 3) we have a man handelling beach cleaner tool,which should be draged by the person who wants to clean but if we attach it to the wheels and give a RF controller system to it it would be not less than the machines existing today in this world and more over it would be less in its cost.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwLYiVUozPrnv85wD51JNxMUSj2GWgovoUClBw4G1GPsgB6qzx) 
@@ -123,6 +144,34 @@ Main IC is the brain of our arduino. we need to know the IC type before uploadin
 
 [7]. (https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwLYiVUozPrnv85wD51JNxMUSj2GWgovoUClBw4G1GPsgB6qzx) 
 
-[8]. (http://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle.jpg)
+[8]. (https://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle.jpg)
 
-[9]. (http://www.hbarber.com/rotators/images/Dual%20Surf%20Rake%20Beach%20Cleaner%20Dump.jpg)
+[9]. (https://www.hbarber.com/rotators/images/Dual%20Surf%20Rake%20Beach%20Cleaner%20Dump.jpg)
+
+[10]. https://nevonprojects.com>rf-controlled beach cleaner robotic vehicle
+
+[11]. https://en.m.wikipedia.org
+
+[12]. https://www.galco.com
+
+[13]. https://learn.sparksfun.com
+
+[14]. https://www.skyfilabs.com
+
+[15]. https://en.wikipedia.org/wiki/sprocket
+
+[16]. https://en.wikipedia.org/wiki/bearing_(mechanical)
+
+[17]. (https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Electric_motor_cycle_2.png/300px-Electric_motor_cycle_2.png) 
+
+[18].(https://www.galco.com/images/moreinfo/relay_diagram.gif)
+
+[19]. (https://cdn.sparkfun.com/assets/9/1/e/4/8/515b4656ce395f8a38000000.png
+
+[20]. (http://suastechsolutions.com/wp-content/uploads/2017/10/Bluetooth-Versus-Bluetooth-Smart_BluetoothDevices.png)
+
+[21]. (https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Sprocket16.png/330px-Sprocket16.png)
+
+[22]. (https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Ball_Bearing2.jpg/330px-Ball_Bearing2.jpg)
+
+
