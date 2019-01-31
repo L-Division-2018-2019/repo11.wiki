@@ -1,5 +1,6 @@
-Sl.nor|electronic components|mechanical components|mechanism involved|links
--|-|-|-|-
+Sl.nor|Components involved|Working principle|Links
+-|-|-|-
+ 
 
 
 
