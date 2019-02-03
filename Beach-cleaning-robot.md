@@ -46,6 +46,7 @@ A beach cleaning machine comprises a motorised vehicle having a receptacle and a
 7) Chains and connecting rods
 8) Shaft and sprockets 
 9) Bearing and filter
+10) Conveyor belts
 
 ## Working of the components
 ### DC motor
@@ -102,6 +103,15 @@ Rotary bearings hold rotating components such as shafts or axles within mechanic
                                         Fig.13 Ball Bearing[22]
 
 
+### Conveyor belts
+
+A conveyor belt is the carrying medium of a belt conveyor system (often shortened to belt conveyor). A belt conveyor system is one of many types of conveyor systems. A belt conveyor system consists of two or more pulleys (sometimes referred to as drums), with an endless loop of carrying medium—the conveyor belt—that rotates about them. One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler pulley. There are two main industrial classes of belt conveyors; Those in general material handling such as those moving boxes along inside a factory and bulk material handling such as those used to transport large volumes of resources and agricultural materials, such as grain, salt, coal, ore, sand, overburden and more[24].
+
+![](https://upload.wikimedia.org/wikipedia/commons/2/2a/Power_transmission_belt.gif)
+
+                                      Fig.14 Conveyor belt[25].
+
+
                           Table 1 Information collected by various sources[23]
 
 Sl.nor|Components involved|Working principle|Links
@@ -112,6 +122,107 @@ Sl.nor|Components involved|Working principle|Links
 4|Bluetooth|Bluetooth Controlled Robotics involves the operation of Robots in accordance with the signals sent from a smart phone using an Android Application and Bluetooth Communication[14]|https://www.skyfilabs.com
 5|Sprocket| Sprockets and chains are also used for power transmission from one shaft to another where slippage is not admissible, sprocket chains being used instead of belts or ropes and sprocket-wheels instead of pulleys. They can be run at high speed and some forms of chain are so constructed as to be noiseless even at high speed[15]|https://en.wikipedia.org/wiki/sprocket 
 6|Bearings|A bearing is a machine element that constrains relative motion to only the desired motion, and reduces friction between moving parts. The design of the bearing may, for example, provide for free linear movement of the moving part or for free rotation around a fixed axis; or, it may prevent a motion by controlling the vectors of normal forces that bear on the moving parts[16]|https://en.wikipedia.org/wiki/bearing_(mechanical).
+
+
+
+Questions|These questions help designers to
+-|-
+1)How do you want the machine to dispose the wastes?
+2)Do you want the machine to send signals,if any fault?|Establish clients objectives
+3)Do you want to trace the machine?
+4)What kind of waste u want the machine to clean?
+5)How much space you can provide for this machine?
+6)How much money you can afford to buy this product?| Identify Constraints
+7)The machine should be fully automatic or semiautomatic?
+8)What measurement on the sand you expect to be cleaned?
+9)Do you want the machine to sense the obstacle to control itself?|Establish functions
+10)Do you want this machine to send you the signal after the waste is fully collected?
+
+
+
+### Information through basic survey and customer interaction and arrive at requirements
+
+
+Observation from Lit.survey|Requirements
+-|-
+1)Based on the cost of other existing machines in the market|The machine cost should not exceed Rs.5000
+2)Machine should alert the user when collecting bin is full|The machine should be added with some sensors to detect the level of waste.
+3)Machine should be able to stop whenever an obstacle comes in front of it|Machine should contain the ultrasonic sensors
+4)Machine should be portable|It should not weigh more than 5 kilograms
+
+
+
+### 1.1 Identify client's objectives
+
+
+Step 1: Prepare the list of design objectives
+
+Sl no.|Objectives
+-|-
+1.|Machine should collect the waste like plastic bottles,used cups.
+2.|It should be easy to use.
+3.|It should be easy to dispose the waste.
+4.|Machine should have sensors to detect the obstacles.
+5.|There should be less human interference.
+
+### Prioritize the identified design objectives
+
+Priority among the various objectives is set through a technique called as Pair Wise Comparison Chart(PCC)
+
+Objectives|Safety|Affordable|Collection of different kind of waste|User friendly|score
+-|-|-|-|-|-
+Safety|*****|1|1|1|3
+Affordable|0|*****|1|1|2
+Collection of different kind of waste|0|0|*****|1|1
+User friendly|0|0|0|*****|0 
+
+### Rank the objectives in order of decreasing value of importance and list is
+
+1) Safety 
+2) Affordable
+3) Collection of different kind of waste
+4) User friendly
+
+### Problem definition 1.1
+
+Design a machine which can collect the wastes like plastic, organic and wet materials on the surface of sand, which should be safe enough to use.
+ 
+### 1.2 Identify constraints
+
+1) Machine should have less power consumption(12 watts).
+2) It should not exceed Rs.5000.
+3) It should not be noisy.
+4) In 5 minutes it should cover an area of 10*10.
+5) It should work with help of less number of labours.
+
+### Problem definition 1.2
+
+Design a machine which is able to clean different types of waste like plastic materials,wet waste and organic materials also present on the sand.It should be able to clean with less human interference.It should be able to clean 10*10 in 5 minutes of time.The cost of which should not exceed Rs.5000.It should not be noisy and use less power.
+
+### 1.3 Identify functions
+1) Alert the user if the collecting bin is full.
+2) Sense the obstacle and stop for 7-10 seconds.
+3) Collect all the waste present on the sand.
+
+### Problem definition version 1.3 
+
+Design a machine which can easily clean the beach by removing the waste.Machine should sense the obstacle and prevent the collision between the machine and the obstacle.Machine should be able to collect materials like plastic waste,wet waste and organic material.It should be easy to operate, less human interference.Ut should be able to clean 10*10 in 5 minutes.Materials used should be durable for longer time.The cost of the machine should exceed Rs.5000.      
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Observation
 1) By looking at the picture we can see that we can use simple toy mechanisms to build a new model of greater innovation and the technique used for the toy to move through electronic gadgets, and remote control mechanism. 
@@ -188,3 +299,7 @@ Sl.nor|Components involved|Working principle|Links
 [22]. (https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Ball_Bearing2.jpg/330px-Ball_Bearing2.jpg)
 
 [23].Table.1 Information collected from various resources.
+
+[24]. https://en.wikipedia.org/wiki/Conveyor_belt
+
+[25]. https://upload.wikimedia.org/wikipedia/commons/2/2a/Power_transmission_belt.gif.
