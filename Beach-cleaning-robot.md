@@ -122,6 +122,7 @@ Sl.nor|Components involved|Working principle|Links
 4|Bluetooth|Bluetooth Controlled Robotics involves the operation of Robots in accordance with the signals sent from a smart phone using an Android Application and Bluetooth Communication[14]|https://www.skyfilabs.com
 5|Sprocket| Sprockets and chains are also used for power transmission from one shaft to another where slippage is not admissible, sprocket chains being used instead of belts or ropes and sprocket-wheels instead of pulleys. They can be run at high speed and some forms of chain are so constructed as to be noiseless even at high speed[15]|https://en.wikipedia.org/wiki/sprocket 
 6|Bearings|A bearing is a machine element that constrains relative motion to only the desired motion, and reduces friction between moving parts. The design of the bearing may, for example, provide for free linear movement of the moving part or for free rotation around a fixed axis; or, it may prevent a motion by controlling the vectors of normal forces that bear on the moving parts[16]|https://en.wikipedia.org/wiki/bearing_(mechanical).
+7|Conveyor Belts|A conveyor belt is the carrying medium of a belt conveyor system (often shortened to belt conveyor). A belt conveyor system is one of many types of conveyor systems| https://en.wikipedia.org/wiki/Conveyor_belt
 
 
 
@@ -208,21 +209,6 @@ Design a machine which is able to clean different types of waste like plastic ma
 
 Design a machine which can easily clean the beach by removing the waste.Machine should sense the obstacle and prevent the collision between the machine and the obstacle.Machine should be able to collect materials like plastic waste,wet waste and organic material.It should be easy to operate, less human interference.Ut should be able to clean 10*10 in 5 minutes.Materials used should be durable for longer time.The cost of the machine should exceed Rs.5000.      
   
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ## Observation
 1) By looking at the picture we can see that we can use simple toy mechanisms to build a new model of greater innovation and the technique used for the toy to move through electronic gadgets, and remote control mechanism. 
