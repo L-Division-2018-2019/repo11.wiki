@@ -116,7 +116,9 @@ Sl.nor|Components involved|Working principle|Links
 5|Bearings|A bearing is a machine element that constrains relative motion to only the desired motion, and reduces friction between moving parts. The design of the bearing may, for example, provide for free linear movement of the moving part or for free rotation around a fixed axis; or, it may prevent a motion by controlling the vectors of normal forces that bear on the moving parts[16]|https://en.wikipedia.org/wiki/bearing_(mechanical).
 6|Conveyor Belts|A conveyor belt is the carrying medium of a belt conveyor system (often shortened to belt conveyor). A belt conveyor system is one of many types of conveyor systems| https://en.wikipedia.org/wiki/Conveyor_belt
 
-
+### Designers: Amogh,Raghavendra,Aishwarya,Bhagyashree
+### Clients:
+### Users:
 
 Questions|These questions help designers to
 -|-
