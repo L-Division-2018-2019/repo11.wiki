@@ -38,15 +38,14 @@ A beach cleaning machine comprises a motorised vehicle having a receptacle and a
 
 ## Components and sub components:
 1) DC motors 
-2) Relay
-3) Arduino
-4) Mounts 
-5) Bluetooth
-6) Wires,screws and wheels
-7) Chains and connecting rods
-8) Shaft and sprockets 
-9) Bearing and filter
-10) Conveyor belts
+2) Arduino
+3) Mounts 
+4) Bluetooth
+5) Wires,screws and wheels
+6) Chains and connecting rods
+7) Shaft and sprockets 
+8) Bearing and filter
+9) Conveyor belts
 
 ## Working of the components
 ### DC motor
