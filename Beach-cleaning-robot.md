@@ -195,6 +195,7 @@ Design a machine which can collect the wastes like plastic, organic and wet mate
 3) It should not be noisy.
 4) In 5 minutes it should cover an area of 10*10.
 5) It should work with help of less number of labours.
+6) It should work for atleast one hour after it is charged.
 
 ### Problem definition 1.2
 
@@ -204,6 +205,7 @@ Design a machine which is able to clean different types of waste like plastic ma
 1) Alert the user if the collecting bin is full.
 2) Sense the obstacle and stop for 7-10 seconds.
 3) Collect all the waste present on the sand.
+4) It should not collect the sand with litter. 
 
 ### Problem definition version 1.3 
 
