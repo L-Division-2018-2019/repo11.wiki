@@ -182,8 +182,7 @@ Sl no.|Objectives
 1.|Machine should collect the waste like plastic bottles,used cups.
 2.|It should be easy to use.
 3.|It should be easy to dispose the waste.
-4.|Machine should have sensors to detect the obstacles.
-5.|There should be less human interference.
+4.|There should be less human interference.
 
 ### Prioritize the identified design objectives
 
@@ -209,26 +208,21 @@ Design a machine which can collect the wastes like plastic, organic and wet mate
  
 ### 1.2 Identify constraints
 
-1) Machine should have less power consumption(12 watts).
-2) It should not exceed Rs.5000.
-3) It should not be noisy.
-4) In 5 minutes it should cover an area of 10*10.
-5) It should work with help of less number of labours.
-6) It should work for atleast one hour after it is charged.
+1) It should not exceed Rs.5000.
+2) It should work for atleast 3 hours after it is charged.
 
 ### Problem definition 1.2
 
-Design a machine which is able to clean different types of waste like plastic materials,wet waste and organic materials also present on the sand.It should be able to clean with less human interference.It should be able to clean 10*10 in 5 minutes of time.The cost of which should not exceed Rs.5000.It should not be noisy and use less power.
+Design a machine which is able to clean different types of waste like plastic materials,wet waste and organic materials also present on the sand.It should be able to clean with less human interference.The cost of which should not exceed Rs.5000.
 
 ### 1.3 Identify functions
-1) Alert the user if the collecting bin is full.
-2) Sense the obstacle and stop for 7-10 seconds.
-3) Collect all the waste present on the sand.
-4) It should not collect the sand with litter. 
+
+1) Collect all the waste present on the sand.
+2) It should not collect the sand with litter. 
 
 ### Problem definition version 1.3 
 
-Design a machine which can easily clean the beach by removing the waste.Machine should sense the obstacle and prevent the collision between the machine and the obstacle.Machine should be able to collect materials like plastic waste,wet waste and organic material.It should be easy to operate, less human interference.Ut should be able to clean 10*10 in 5 minutes.Materials used should be durable for longer time.The cost of the machine should exceed Rs.5000.      
+Design a machine which can easily clean the beach by removing the waste.Machine should be able to collect materials like plastic waste,wet waste and organic material.It should be easy to operate, less human interference.The cost of the machine should exceed Rs.5000.     
   
 
 ## Observation
