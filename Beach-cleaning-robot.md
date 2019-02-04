@@ -57,13 +57,6 @@ A DC motors speed can be controlled over a wide range,using either a variable su
 
                                      Fig.8 DC motor[17]
 
-### Relay
-Relays are the switches that open and close circuits electromechanically or electronically.Relays control one electrical circuit by opening and closing contacts in another circuit.When relay contact is normally open(NO),there is an open contact when the relay is not energized.When a relay contact is normally closed(NC),there is a closed contact when the relay is not energized.Relays are generally used to switch smaller currents in a control circuit and do not usually control power consuming devices except for small motors and solenoids that draw low amps[12]. 
-
-![](https://www.galco.com/images/moreinfo/relay_diagram.gif)
-
-                      
-                                      Fig.9 Relay[18]
 
 ### Arduino
 Arduino is used for building electronics projects. Arduino consists of both a physical programmable circuit board(often referred to as a micro controller) and a piece of software,or IDE(integrated Development Environment)that runs on your computer ,used to write and upload code to the physical board[13].
