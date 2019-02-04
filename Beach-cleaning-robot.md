@@ -11,9 +11,35 @@ A beach cleaner vehicle is drawn across sand.A scraper blade shaves a layer of s
 There are many products related to beach cleaning, everyone of them has the unique designs related to the usage,area and need.There are many beach cleaning products such as Walk-behind beach cleaner,Tractor attached beach cleaner,raking beach cleaner and a tractor-pulled beach cleaner.There is a common mechanism behind all the beach cleaning machines, a sand cleaning machine,beach cleaner is a vehicle that drags a raking or sifting device over beach sand to remove rubbish and other foreign matter.They are manually self-pulled vehicles on tracks or wheels or pulled by quad-bike or tractor. Beach cleaning machines work by collecting sand by way of a scoop or drag mechanism and then raking of sifting anything large enough to be considered foreign matter,stones,litter and other items[1].
 
 ## Existing solutions for beach cleaning 
-The present beach cleaning machine discretely lifts debris off the surface of sandy beaches.As the apparatus moves forward over the beach surface the drum rotates in opposite direction.The rotation of the drum compresses non rigid projections which press against the sand surface.As the drum further rotates,the debris left scattered is filled in, along with that in hauls some amount of sand and water with it in the drum.
-Another existing solution is of the hand beach cleaning tool with which we can move it with our own will and clean the beach[2].       
-           
+
+ 
+
+
+1. The tool which can have the conveyor belts and sharp lifting appliances can lift the trash upwards and put it into the bag which is attached to it so that it can be taken to the dumping area.
+![](http://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle.jpg)
+
+                                    Fig.6 RF controlled beach cleaner[8].
+
+2.  Solarino Sand Beach Cleaner Robot is a particular combination between our powerful tracked mobile robot XBOT and one of its working units; it is the first ecofriendly, remote-controlled beach cleaning machine able to move both on wet and dry sandy terrain and to remove rubbish and other foreign matter. Totally electrically driven, powered by full isolated GEL batteries and also by solar energy, silent, accurate and robust, Solarino Beach Cleaner provides a comfortable and a low environmental solution for beach cleaning.
+It is robust since frame and tracks undercarriage are not only protected by paint, but also fully hot-dip-galvanized using both stainless steel and aluminium; the wide matched tread helps to optimizing the traction system performance both on wet and dry sandy terrains by providing a good flotation in any situation. The vibrating mechanical sifter is silent, robust and precise and its working parameters are totally configurable by using the remote transmitter.
+It is silent and eco-friendly because Solarino Beach Cleaner Robot is totally electrically driven and does not use internal combustion engines or idraulic systems; it uses electric linear actuators to configure the working-depth parameter and to execute rubbish unloading operations[26].
+
+![](http://www.dronyx.com/wp-content/uploads/2016/03/xbot-con-rastrello21.png)[27].
+
+                                            Fig.15 Solarino Beach cleaner.
+
+3. Beach cleaner BCK02A has excellent performance on beaches. The strong power of the cleaner makes it can pass through all terriens. No matter sea rocks or soft sands, the BCK02A can reach everywhere. 
+
+The BCK02A has high adapting ability. BCK02A has passed the PI test, it can be dust proof under 20 millibar, as well as water proof under 360 degree pulse of water and big waves. 
+
+BCK02A also has great developing ability, one can choose different size and different kind of cleaning machines according to the real needs. 
+
+All parameters can be customized according to customer needs. [28]
+
+![](https://image.made-in-china.com/43f34j00nsBakEbgbyru/Beach-Cleaning-Machine-Platform-Beach-Cleaner-Robot-BCK02A-.jpg) [29]
+
+                          Fig.16 Beach cleaner BCK02A
+
 ## Direct solutions 
 ### 1) Creating a beach cleaning model
 A beach cleaning machine comprises a motorised vehicle having receptacle and a compactor for compressing material in the receptacle and a collection device for collecting litter into the receptacle,the collection device.Which is controlled with the help of bluetooth(i.e remote controlled)[3].
@@ -284,3 +310,11 @@ Design a machine which can easily clean the beach by removing the waste.Machine 
 [24]. https://en.wikipedia.org/wiki/Conveyor_belt
 
 [25]. https://upload.wikimedia.org/wikipedia/commons/2/2a/Power_transmission_belt.gif.
+
+[26]. http://www.dronyx.com/solarino-beach-cleaner-robot/
+
+[27].(http://www.dronyx.com/wp-content/uploads/2016/03/xbot-con-rastrello21.png)
+
+[28]. https://jrobot.en.made-in-china.com/product/OKhQWxJbORUP/China-Beach-Cleaning-Machine-Platform-Beach-Cleaner-Robot-BCK02A-.html
+
+[29].[](https://image.made-in-china.com/43f34j00nsBakEbgbyru/Beach-Cleaning-Machine-Platform-Beach-Cleaner-Robot-BCK02A-.jpg)
