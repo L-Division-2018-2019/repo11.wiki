@@ -1,6 +1,6 @@
 ### Designers: Amogh,Raghavendra,Aishwarya,Bhagyashree
-### Clients:
-### Users:
+### Clients: Neha Mam
+### Users: Public
 
 Questions|Answers|Category
 -|-|-
@@ -13,9 +13,8 @@ Questions|Answers|Category
 7)How will be the garbage removed from the robot?|It will removed manually|Function
 8)Is it a portable robot?|Yes it will be portable robot|Objective
 9)Can the robot destroy the waste?|Yes it can destroy the waste|Function
-
-
-
+10)What will be the range of wireless control of robot?|It will be around 10 meters|Constraints
+11)How will the robot drive through the sand|Robot will have wide tyres|Objectives
 
 
 ### Information through basic survey and customer interaction and arrive at requirements
@@ -24,23 +23,8 @@ Questions|Answers|Category
 Observation from Lit.survey|Requirements
 -|-
 1)Based on the cost of other existing machines in the market|The machine cost should not exceed Rs.5000
-2)Machine should alert the user when collecting bin is full|The machine should be added with some sensors to detect the level of waste.
-3)Machine should be able to stop whenever an obstacle comes in front of it|Machine should contain the ultrasonic sensors
-4)Machine should be portable|It should not weigh more than 5 kilograms
-
-
-
-### 1.1 Identify client's objectives
-
-
-Step 1: Prepare the list of design objectives
-
-Sl no.|Objectives
--|-
-1.|Machine should collect the waste like plastic bottles,used cups.
-2.|It should be easy to use.
-3.|It should be easy to dispose the waste.
-4.|There should be less human interference.
+3)Based on the efficiency of the cleaning|The robot should clean efficiently everything.
+2)Machine should be portable|It should not weigh more than 10 kilograms
 
 ### Prioritize the identified design objectives
 
@@ -62,111 +46,56 @@ User friendly|0|0|0|*****|0
 
 ### Problem definition 1.1
 
-Design a machine which can collect the wastes like plastic, organic and wet materials on the surface of sand, which should be safe enough to use.
+Design a robot which can collect the wastes like plastic, organic and wet materials on the surface of sand, which should 
+
+be safe enough to use and portable in use . The robot should be cost efficient which will not exceed about 5000 rupees
+
+ and which can work for at least 3 hours and it should be controlled by only one man and the robot will be controlled by 
+
+wireless means like Bluetooth .The device should destroy the litter collected. The wireless should have a wide range of 
+
+10 meters and it should create even level surface 
+
+of sand.  
+
+
+### 1.1 Identify client's objectives
+
+
+Step 1: Prepare the list of design objectives
+
+1.Robot should be controlled  by wireless ways.
+
+2.Robot should efficiently collect all the waste.
  
+3.Robot should be portable in use.
+
+4.The robot should have wide tyres to drive through sand 
+
+
 ### 1.2 Identify constraints
 
 1) It should not exceed Rs.5000.
+
 2) It should work for atleast 3 hours after it is charged.
 
-### Problem definition 1.2
+3) The wireless connection should have a range of 10 meters.
 
-Design a machine which is able to clean different types of waste like plastic materials,wet waste and organic materials also present on the sand.It should be able to clean with less human interference.The cost of which should not exceed Rs.5000.
+4) The robot can be controlled by only 1 individual.
+
 
 ### 1.3 Identify functions
 
-1) Collect all the waste present on the sand.
-2) It should not collect the sand with litter. 
+1) Build a wireless connection between robot and the controller.
 
-### Problem definition version 1.3 
+2) Collection of the litter , waste efficiently from the beach.
 
-Design a machine which can easily clean the beach by removing the waste.Machine should be able to collect materials like plastic waste,wet waste and organic material.It should be easy to operate, less human interference.The cost of the machine should exceed Rs.5000.     
-  
+3) Destroy the waste collected in the robot.
 
-## Observation
-1) By looking at the picture we can see that we can use simple toy mechanisms to build a new model of greater innovation and the technique used for the toy to move through electronic gadgets, and remote control mechanism. 
-![](https://cdn-blog.adafruit.com/uploads/2016/10/RobotMissionsHero-e1476666044696.jpg)
+4) Manually remove the garbage.
 
-                              Fig.3 Robotic toy mechanism[5].
-
-
-2) Using the robotic and coding technique,which has the capability of sensing only the trash material in the surroundings but not the litter materials which can be achieved by coding.
-                   ![](https://i.ytimg.com/vi/S-mlmCVlXGM/maxresdefault.jpg)  
-
-                                Fig.4 Robotic and coding mechanism
-
+5) Make a even level surface of sand after collecting the garbage .
  
-3) we have a man handelling beach cleaner tool,which should be draged by the person who wants to clean but if we attach it to the wheels and give a RF controller system to it it would be not less than the machines existing today in this world and more over it would be less in its cost.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwLYiVUozPrnv85wD51JNxMUSj2GWgovoUClBw4G1GPsgB6qzx) 
 
-                       fig.5 Man handelling tool[7].   
 
-4. The tool which can have the conveyor belts and sharp lifting appliances can lift the trash upwards and put it into the bag which is attached to it so that it can be taken to the dumping area.
-![](http://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle.jpg)
-
-                                    Fig.6 RF controlled beach cleaner[8].
-
-5. Constructing such a huge and heavy model which will be able to crush the materials and pick them up with which some useful materials can be formed and which can be used in daily lives (like trash bins).
-
-![](http://www.hbarber.com/rotators/images/Dual%20Surf%20Rake%20Beach%20Cleaner%20Dump.jpg)
-
-                                     Fig.7 Huge beach cleaning machines[9].  
-# References
-[1]. https://patents.google.com/patent/US5133413A/en
-
-[2]. https://patentimages.storage.googleapis.com/10/90/dd/167e18ca3fdc9d/US5122412.pdf
-
-[3]. https://patents.google.com/patent/US20050205270A1/en?q=~patent%2fUS5133413A
-
-[4]. (https://img1.wsimg.com/isteam/ip/25346714-bc24-412a-8d7c-f78793d55916/d09bf64f-31a8-4c5c-ba43-4eb9cddf4d14.JPG/:/cr=t:25.36%25,l:0%25,w:100%25,h:66.67%25/rs=w:1136,h:568,cg:true)
-
-[5]. https://cdn-blog.adafruit.com/uploads/2016/10/RobotMissionsHero-e1476666044696.jpg)
-
-[6]. https://i.ytimg.com/vi/S-mlmCVlXGM/maxresdefault.jpg)  
-
-[7]. (https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwLYiVUozPrnv85wD51JNxMUSj2GWgovoUClBw4G1GPsgB6qzx) 
-
-[8]. (https://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle.jpg)
-
-[9]. (https://www.hbarber.com/rotators/images/Dual%20Surf%20Rake%20Beach%20Cleaner%20Dump.jpg)
-
-[10]. https://nevonprojects.com>rf-controlled beach cleaner robotic vehicle
-
-[11]. https://en.m.wikipedia.org
-
-[12]. https://www.galco.com
-
-[13]. https://learn.sparksfun.com
-
-[14]. https://www.skyfilabs.com
-
-[15]. https://en.wikipedia.org/wiki/sprocket
-
-[16]. https://en.wikipedia.org/wiki/bearing_(mechanical)
-
-[17]. (https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Electric_motor_cycle_2.png/300px-Electric_motor_cycle_2.png) 
-
-[18].(https://www.galco.com/images/moreinfo/relay_diagram.gif)
-
-[19]. (https://cdn.sparkfun.com/assets/9/1/e/4/8/515b4656ce395f8a38000000.png
-
-[20]. (http://suastechsolutions.com/wp-content/uploads/2017/10/Bluetooth-Versus-Bluetooth-Smart_BluetoothDevices.png)
-
-[21]. (https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Sprocket16.png/330px-Sprocket16.png)
-
-[22]. (https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Ball_Bearing2.jpg/330px-Ball_Bearing2.jpg)
-
-[23].Table.1 Information collected from various resources.
-
-[24]. https://en.wikipedia.org/wiki/Conveyor_belt
-
-[25]. https://upload.wikimedia.org/wikipedia/commons/2/2a/Power_transmission_belt.gif.
-
-[26]. http://www.dronyx.com/solarino-beach-cleaner-robot/
-
-[27].(http://www.dronyx.com/wp-content/uploads/2016/03/xbot-con-rastrello21.png)
-
-[28]. https://jrobot.en.made-in-china.com/product/OKhQWxJbORUP/China-Beach-Cleaning-Machine-Platform-Beach-Cleaner-Robot-BCK02A-.html
-
-[29].[](https://image.made-in-china.com/43f34j00nsBakEbgbyru/Beach-Cleaning-Machine-Platform-Beach-Cleaner-Robot-BCK02A-.jpg)
