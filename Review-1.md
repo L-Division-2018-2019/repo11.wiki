@@ -44,12 +44,6 @@ User friendly|0|0|0|*****|0
 3) Collection of different kind of waste
 4) User friendly
 
-### Problem definition 1.1
-
-Design a robot which can collect the wastes like plastic, organic and wet materials on the surface of sand, which should 
-be safe enough to use and portable in use . The robot should be cost efficient which will not exceed about 5000 rupees and which can work for at least 3 hours and it should be controlled by only one man and the robot will be controlled by wireless means like Bluetooth .The device should destroy the litter collected. The wireless should have a wide range of 
-10 meters and it should create even level surface of sand.  
-
 
 ### 1.1 Identify client's objectives
 
@@ -64,6 +58,10 @@ Step 1: Prepare the list of design objectives
 
 4.The robot should have wide tyres to drive through sand 
 
+### Problem definition 1.1
+
+Design a robot which can collect the wastes like plastic, organic and wet materials on the surface of sand, which should 
+be safe enough to use and portable in use .It should be controlled by only one man and the robot will be controlled by wireless means like Bluetooth .The device should destroy the litter collected. 
 
 ### 1.2 Identify constraints
 
@@ -74,6 +72,12 @@ Step 1: Prepare the list of design objectives
 3) The wireless connection should have a range of 10 meters.
 
 4) The robot can be controlled by only 1 individual.
+
+5) Since it a small robot it can destroy only little quantity like plastic bags, cigarettes , plastics cups , papers , small shells. etc.
+
+### Problem definition 1.2
+
+The robot should be cost efficient which will not exceed about 5000 rupees and which can work for at least 3 hours and it should be controlled by only one man.The device should destroy the litter collected. The wireless should have a wide range of 10 meters.
 
 
 ### 1.3 Identify functions
@@ -86,7 +90,13 @@ Step 1: Prepare the list of design objectives
 
 4) Manually remove the garbage.
 
-5) Make a even level surface of sand after collecting the garbage .
+5) Make a even level surface of sand after collecting the garbage.
+
+### Problem definition 1.3
+
+Design a robot which can collect the wastes like plastic, organic and wet materials on the surface of sand, which should 
+be safe enough to use and portable in use . The robot should be cost efficient which will not exceed about 5000 rupees and which can work for at least 3 hours and it should be controlled by only one man and the robot will be controlled by wireless means like Bluetooth .The device should destroy the litter collected. The wireless should have a wide range of 
+10 meters and it should create even level surface of sand.  
  
 
 
