@@ -4,14 +4,14 @@
 
 Questions|Answers|Category
 -|-|-
-1)How long should the robot should work?|It can work for a time period of 3 hours|Constraints
+1)How long the robot can work?|It can work for a time period of 3 hours|Constraints
 2)How many labours are required to control the robot?|It can be controlled by an individual person|Constraints
-3)What could be the cost of making of robot?|It can have a cost of around 5000 rupees|Constraints
-4)How can the robot be controlled?|It will be controlled by Bluetooth connection|Function
-5)Will the robot efficiently clean the litter present on the beach|It will clean the efficiently|Objective
-6)What about the uneven surface created at the beach?|It will make the surface even in leve|Function 
+3)What would be the cost of robot?|It can cost around 5000 rupees|Constraints
+4)How can the robot be controlled?|It can be controlled by Bluetooth connection|Function
+5)Will the robot efficiently clean the litter present on the beach|It will clean the litter efficiently|Objective
+6)What about the uneven surface created at the beach?|It will make the surface even in level|Function 
 7)How will be the garbage removed from the robot?|It will removed manually|Function
-8)Is it a portable robot?|Yes it will be portable robot|Objective
+8)Is it a portable robot?|Yes it is a portable robot|Objective
 9)Can the robot destroy the waste?|Yes it can destroy the waste|Function
 10)What will be the range of wireless control of robot?|It will be around 10 meters|Constraints
 11)How will the robot drive through the sand|Robot will have wide tyres|Objectives
@@ -23,7 +23,7 @@ Questions|Answers|Category
 Observation from Lit.survey|Requirements
 -|-
 1)Based on the cost of other existing machines in the market|The machine cost should not exceed Rs.5000
-3)Based on the efficiency of the cleaning|The robot should clean efficiently everything.
+3)Based on the efficiency of cleaning|The robot should clean everything efficiently.
 2)Machine should be portable|It should not weigh more than 10 kilograms
 
 ### Prioritize the identified design objectives
@@ -54,14 +54,14 @@ Step 1: Prepare the list of design objectives
 
 2.Robot should efficiently collect all the waste.
  
-3.Robot should be portable in use.
+3.Robot should be portable.
 
-4.The robot should have wide tyres to drive through sand 
+4.The robot should have wide tyres to drive through sand. 
 
 ### Problem definition 1.1
 
 Design a robot which can collect the wastes like plastic, organic and wet materials on the surface of sand, which should 
-be safe enough to use and portable in use .It should be controlled by only one man and the robot will be controlled by wireless means like Bluetooth .The device should destroy the litter collected. 
+be safe enough to use and portable.It should be controlled by an individual and the robot will be controlled by wireless means like Bluetooth .The device should destroy the litter collected. 
 
 ### 1.2 Identify constraints
 
@@ -71,20 +71,20 @@ be safe enough to use and portable in use .It should be controlled by only one m
 
 3) The wireless connection should have a range of 10 meters.
 
-4) The robot can be controlled by only 1 individual.
+4) The robot should be controlled by an individual.
 
-5) Since it a small robot it can destroy only little quantity like plastic bags, cigarettes , plastics cups , papers , small shells. etc.
+5) As it is a small robot it can destroy only the materials like plastic bags, cigarettes , plastics cups , papers , small shells. etc.
 
 ### Problem definition 1.2
 
-The robot should be cost efficient which will not exceed about 5000 rupees and which can work for at least 3 hours and it should be controlled by only one man.The device should destroy the litter collected. The wireless should have a wide range of 10 meters.
+The robot should not exceed about 5000 rupees, should work for at least 3 hours and it should be controlled by an individual.The device should destroy the litter collected and wireless connection should have a wide range of 10 meters.
 
 
 ### 1.3 Identify functions
 
 1) Build a wireless connection between robot and the controller.
 
-2) Collection of the litter , waste efficiently from the beach.
+2) Collection of the litter from the shore of the beach.
 
 3) Destroy the waste collected in the robot.
 
@@ -95,8 +95,7 @@ The robot should be cost efficient which will not exceed about 5000 rupees and w
 ### Problem definition 1.3
 
 Design a robot which can collect the wastes like plastic, organic and wet materials on the surface of sand, which should 
-be safe enough to use and portable in use . The robot should be cost efficient which will not exceed about 5000 rupees and which can work for at least 3 hours and it should be controlled by only one man and the robot will be controlled by wireless means like Bluetooth .The device should destroy the litter collected. The wireless should have a wide range of 
-10 meters and it should create even level surface of sand.  
+be safe enough to use and portable. The robot should not exceed about 5000 rupees, which can work for at least 3 hours and it should be controlled by an individual and the robot will be controlled by wireless means like Bluetooth .The device should destroy the litter collected, wireless connection should have a wide range of 10 meters and it should create even level surface of sand.  
  
 
 
