@@ -13,17 +13,14 @@
 
 
 
+
 ### 5.Morphological chart
 
+INPUT|Designs|Designs|Designs
+-|-|-|-
+1)Collection of waste|Using Conveyor belt![](http://www.beachcleaner.com/uploads/5/8/9/9/5899959/giphy-2_orig.gif)![](https://www.groupact.com/images/waste-management-industry.jpg)|Using mesh connecting it to machine![](https://banner2.kisspng.com/20180617/qsv/kisspng-combing-tool-sand-rake-irrigation-5b26eb4c756a57.797132891529277260481.jpg)![](https://i.ytimg.com/vi/5NMoOhiA9lk/maxresdefault.jpg)|using
+2)Controlling device|Bluetooth connection![](https://maker.pro/storage/xGHSPgr/xGHSPgrXjdGGHNqMCWlWXsEj4xZYhZdxlYnJ1ONB.jpeg)|R.F Control![](https://image.made-in-china.com/43f34j00QJMTGazImuqU/12V-Multi-Channel-RF-Remote-Control-RGB-LED-Controller.jpg)|Using   
+3)Destroying Waste|Using blades![](http://www.intcorecycling.com/pics/crusher-blade-151027.jpg)|Using Crushers![](https://i.ytimg.com/vi/7aoc8tOvbwI/maxresdefault.jpg)|Using garbage compactor![](https://i.ytimg.com/vi/L-SHtNHkUk8/maxresdefault.jpg)
 
-
-INPUT                        Designs
-
-
-1. Collection of waste      i)Using Conveyor belt   ii)Using mesh    
-
-
-2.Controlling device        i)Bluetooth connection  ii)R.F Control    
-
-
-3.Destroying Waste          i)Using blades          ii)Using Crushers
+ 
+* * 1. 
