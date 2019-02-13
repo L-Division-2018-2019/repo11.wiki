@@ -10,6 +10,9 @@ INPUT|OUTPUT
 
 
 
+
+
+
 ### 2.List of main functions of a system
 
 1) Build a wireless connection between robot and the controller.
@@ -24,7 +27,50 @@ INPUT|OUTPUT
 
 ### 3.Functional tree
 
-### 5. Glass box represntstion
+![](http://i63.tinypic.com/efjwww.png)
+
+
+### 4.User Interaction-System Behavior table
+  
+### 4.1 Building Wireless connection
+Steps|User action|System Behavior
+-|-|-
+1).|Switch on the batteries of both mobile and robot|
+2).|Send the Bluetooth signal|
+3).|                         |Accept the Bluetooth signal
+4).|                         |Confirm the Bluetooth signal
+5).|                         |Wireless connection built
+
+### 4.2 Collecting the Garbage
+Steps|User action|System Behavior
+-|-|-
+1).|Send the signal to switch on the conveyor belt|
+2).|                                              |Accept the signal sent
+3).|                                              |Confirm the signal received
+4).|                                              |Revolving of conveyor belt
+5).|Send the signal for motion of the machine     |
+6).|                                              |Accept the signal sent
+7).|                                              |Confirm the signal received
+8).|                                              |Collection of the garbage and sent to destruction box
+9).|Send the signal to switch off the conveyor belt|
+10).|                                              |Accept the signal sent
+11).|                                              |Confirm the signal received
+
+### 4.2 Destruction of the Garbage
+Steps|User action|System Behavior
+-|-|-
+1).|Send the signal to switch on the blades for crushing|
+2).|                                              |Accept the signal sent
+3).|                                              |Confirm the signal received
+4).|                                              |Revolving of blades
+5).|                                              |Destruction of the garbage
+9).|Send the signal to switch off the blades of crushing|
+10).|                                              |Accept the signal sent
+11).|                                              |Confirm the signal received
+12).|Remove the Garbage manually
+
+
+### 5.Glass box represntstion
 ![](http://i63.tinypic.com/2ytv09j.jpg)
 
 
@@ -38,3 +84,5 @@ INPUT|Designs|Designs|Designs
 3)Destroying Waste|Using blades![](http://www.intcorecycling.com/pics/crusher-blade-151027.jpg)|Using Crushers![](https://i.ytimg.com/vi/7aoc8tOvbwI/maxresdefault.jpg)|Using garbage compactor![](https://i.ytimg.com/vi/L-SHtNHkUk8/maxresdefault.jpg)
 
  ### 7.Cocepts
+
+
