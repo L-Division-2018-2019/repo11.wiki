@@ -83,6 +83,7 @@ INPUT|Designs|Designs|Designs
 2)Controlling device|Bluetooth connection![](https://maker.pro/storage/xGHSPgr/xGHSPgrXjdGGHNqMCWlWXsEj4xZYhZdxlYnJ1ONB.jpeg)|R.F Control![](https://image.made-in-china.com/43f34j00QJMTGazImuqU/12V-Multi-Channel-RF-Remote-Control-RGB-LED-Controller.jpg)|Using   
 3)Destroying Waste|Using blades![](http://www.intcorecycling.com/pics/crusher-blade-151027.jpg)|Using Crushers![](https://i.ytimg.com/vi/7aoc8tOvbwI/maxresdefault.jpg)|Using garbage compactor![](https://i.ytimg.com/vi/L-SHtNHkUk8/maxresdefault.jpg)
 
- ### 7.Cocepts
+ ### 7.Concepts
+
 
 
