@@ -130,3 +130,13 @@ Desgins|Wireless connections|Collection of garbage|Destruction of garbage
 
 Design 1.
 ![](http://i65.tinypic.com/2uq278x.jpg)
+
+Design 2.
+![](http://i65.tinypic.com/ve6bg9.jpg)
+
+
+Desgin 3.
+![](http://i63.tinypic.com/oqetcl.jpg)
+
+Desgin 4.
+![](http://i63.tinypic.com/mineic.jpg)
