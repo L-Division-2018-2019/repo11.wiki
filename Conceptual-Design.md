@@ -128,15 +128,26 @@ Desgins|Wireless connections|Collection of garbage|Destruction of garbage
 4)Design 4|Using R.F Control|Using Coneyor belt|Using  sharp Blades
 
 
-Design 1.
+###Design 1.
+
 ![](http://i65.tinypic.com/2uq278x.jpg)
 
-Design 2.
+
+
+### 2.Design
+
 ![](http://i65.tinypic.com/ve6bg9.jpg)
 
 
-Desgin 3.
+
+### 3. Desgin
+
+
 ![](http://i63.tinypic.com/oqetcl.jpg)
 
-Desgin 4.
+
+
+### Desgin 4.
+
+
 ![](http://i63.tinypic.com/mineic.jpg)
