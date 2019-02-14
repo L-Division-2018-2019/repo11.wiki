@@ -93,4 +93,5 @@ Desgins|Wireless connections|Collection of garbage|Destruction of garbage
 4)Design 4|Using R.F Control|Using Coneyor belt|Using  sharp Blades
 
 
+Design 1.
 ![](http://i65.tinypic.com/2uq278x.jpg)
