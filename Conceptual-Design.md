@@ -6,7 +6,7 @@
 INPUT|OUTPUT
 -|-
 1)Electrical Energy|Mechanical work
-2)Sending Bluetooth signals|Build wireess connection
+2)Sending Bluetooth signals|Build wirless connection
 3)Garbage|Destroyed and compressed Garbage
 
 
