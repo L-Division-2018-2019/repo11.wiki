@@ -90,7 +90,7 @@ Desgins|Wireless connections|Collection of garbage|Destruction of garbage
 1)Design 1|Using bluetooth|Using Conveyor belt|Using Compressing machine
 2)Design 2|Using R.F Control|Using Mesh|Using Sharp Blenders
 3)Design 3|Using Bluetooth|Using Mesh|Using Compressing Machine
-4)Design 4Using R.F Control|Using Coneyor belt|Using  sharp Blades
+4)Design 4|Using R.F Control|Using Coneyor belt|Using  sharp Blades
 
 
 ![](http://i65.tinypic.com/2uq278x.jpg)
