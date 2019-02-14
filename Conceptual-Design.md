@@ -1,10 +1,16 @@
 ### 1. Black Box representation
 
+
+
+
 INPUT|OUTPUT
 -|-
 1)Electrical Energy|Mechanical work
 2)Sending Bluetooth signals|Build wireess connection
 3)Garbage|Destroyed and compressed Garbage
+
+
+
 
 ![](http://i64.tinypic.com/2lu9ds6.png)
 
@@ -14,6 +20,8 @@ INPUT|OUTPUT
 
 
 ### 2.List of main functions of a system
+
+
 
 1) Build a wireless connection between robot and the controller.
 
@@ -25,14 +33,22 @@ INPUT|OUTPUT
 
 5) Make a even level surface of sand after collecting the garbage
 
+
+
 ### 3.Functional tree
+
+
 
 ![](http://i63.tinypic.com/efjwww.png)
 
 
 ### 4.User Interaction-System Behavior table
+
+
   
 ### 4.1 Building Wireless connection
+
+
 Steps|User action|System Behavior
 -|-|-
 1).|Switch on the batteries of both mobile and robot|
@@ -41,7 +57,11 @@ Steps|User action|System Behavior
 4).|                         |Confirm the Bluetooth signal
 5).|                         |Wireless connection built
 
+
+
 ### 4.2 Collecting the Garbage
+
+
 Steps|User action|System Behavior
 -|-|-
 1).|Send the signal to switch on the conveyor belt|
@@ -56,7 +76,12 @@ Steps|User action|System Behavior
 10).|                                              |Accept the signal sent
 11).|                                              |Confirm the signal received
 
+
+
+
 ### 4.2 Destruction of the Garbage
+
+
 Steps|User action|System Behavior
 -|-|-
 1).|Send the signal to switch on the blades for crushing|
@@ -70,12 +95,19 @@ Steps|User action|System Behavior
 12).|Remove the Garbage manually
 
 
+
 ### 5.Glass box represntstion
+
+
+
 ![](http://i63.tinypic.com/2ytv09j.jpg)
 
 
 
+
+
 ### 6.Morphological chart
+
 
 INPUT|Designs|Designs|Designs
 -|-|-|-
@@ -83,7 +115,10 @@ INPUT|Designs|Designs|Designs
 2)Controlling device|Bluetooth connection![](https://maker.pro/storage/xGHSPgr/xGHSPgrXjdGGHNqMCWlWXsEj4xZYhZdxlYnJ1ONB.jpeg)|R.F Control![](https://image.made-in-china.com/43f34j00QJMTGazImuqU/12V-Multi-Channel-RF-Remote-Control-RGB-LED-Controller.jpg)|Using   
 3)Destroying Waste|Using blades![](http://www.intcorecycling.com/pics/crusher-blade-151027.jpg)|Using Crushers![](https://i.ytimg.com/vi/7aoc8tOvbwI/maxresdefault.jpg)|Using garbage compactor![](https://i.ytimg.com/vi/L-SHtNHkUk8/maxresdefault.jpg)
 
+
+
  ### 7.Concepts
+
 
 Desgins|Wireless connections|Collection of garbage|Destruction of garbage
 -|-|-|-
