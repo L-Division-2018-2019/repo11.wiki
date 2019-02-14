@@ -95,7 +95,7 @@ The robot should not exceed about 5000 rupees, should work for at least 3 hours 
 ### Problem definition 1.3
 
 Design a robot which can collect the wastes like plastic, organic and wet materials on the surface of sand, which should 
-be safe enough to use and portable. The robot should not exceed about 5000 rupees, which can work for at least 3 hours and it should be controlled by an individual and the robot will be controlled by wireless means like Bluetooth .The device should destroy the litter collected, wireless connection should have a wide range of 10 meters and it should create even level surface of sand.  
+be safe enough to use and  it should be portable. The robot should not exceed the cost of 5000 rupees, which can work for at least 3 hours when fully charged and it can be controlled by only one individual and the robot will be controlled by wireless means like Bluetooth .The device should destroy the litter collected,the wireless connection should have a wide range of 10 meters and it should create an even level surface of sand at the end of cleaning.  
  
 
 
