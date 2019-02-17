@@ -62,4 +62,8 @@ Design Idea no.|Objectie|Score Given|Justification
 
 ### 5.Clustering of sub-function and functions in to sub system in glass box
 
-### 6.Identified 
+### 6.Identified list of subsystems
+
+### 7.Functional tree Vs Component hirerarchy
+
+### 8.System interaction details table
