@@ -66,4 +66,6 @@ Design Idea no.|Objectie|Score Given|Justification
 
 ### 7.Functional tree Vs Component hirerarchy
 
+![](http://i64.tinypic.com/2la95w3.png)
+
 ### 8.System interaction details table
