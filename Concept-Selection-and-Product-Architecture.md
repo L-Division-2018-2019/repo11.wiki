@@ -36,3 +36,30 @@ Design Idea no.|Objectie|Score Given|Justification
 1|Efficient Movement|7|
 1|Efficient Crushing|6|
 1|Cost|5|
+2|Safety|9| 
+2|Efficient Collection|8|
+2|Efficient Movement|7|
+2|Efficient Crushing|6|
+2|Cost|5|
+3|Safety|9| 
+3|Efficient Collection|8|
+3|Efficient Movement|7|
+3|Efficient Crushing|6|
+3|Cost|5|
+4|Safety|9| 
+4|Efficient Collection|8|
+4|Efficient Movement|7|
+4|Efficient Crushing|6|
+4|Cost|5|
+
+
+
+
+
+
+
+### 4.Selected Design
+
+### 5.Clustering of sub-function and functions in to sub system in glass box
+
+### 6.Identified 
