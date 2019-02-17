@@ -62,6 +62,8 @@ Design Idea no.|Objectie|Score Given|Justification
 
 ### 5.Clustering of sub-function and functions in to sub system in glass box
 
+![](http://i63.tinypic.com/2ytv09j.jpg)
+
 ### 6.Identified list of subsystems
 
 ### 7.Functional tree Vs Component hirerarchy
@@ -69,3 +71,53 @@ Design Idea no.|Objectie|Score Given|Justification
 ![](http://i64.tinypic.com/2la95w3.png)
 
 ### 8.System interaction details table
+
+### 4.1 Building Wireless connection
+
+
+Steps|User action|System Behavior
+-|-|-
+1).|Switch on the batteries of both mobile and robot|
+2).|Sending signal|
+3).|                         |Accept the  signal
+4).|                         |Confirm the signal
+5).|                         |Wireless connection built
+
+
+
+### 4.2 Collecting the Garbage
+
+
+Steps|User action|System Behavior
+-|-|-
+1).|Send the signal to switch on the machine|
+2).|                                              |Accept the signal sent
+3).|                                              |Confirm the signal received
+4).|                                              |Start collecting the trash
+5).|Send the signal for motion of the machine     |
+6).|                                              |Accept the signal sent
+7).|                                              |Confirm the signal received
+8).|                                              |Collection of the garbage and sent to destruction box
+9).|Send the signal to switch off the trash cleaning machine|
+10).|                                              |Accept the signal sent
+11).|                                              |Confirm the signal received
+
+
+
+
+### 4.2 Destruction of the Garbage
+
+
+Steps|User action|System Behavior
+-|-|-
+1).|Send the signal to switch on the machine for crushing|
+2).|                                              |Accept the signal sent
+3).|                                              |Confirm the signal received
+4).|                                              |Revolving of crushing 
+5).|                                              |Destruction of the trash
+9).|Send the signal to switch off the machine of crushing|
+10).|                                              |Accept the signal sent
+11).|                                              |Confirm the signal received
+12).|Remove the Garbage manually
+
+
