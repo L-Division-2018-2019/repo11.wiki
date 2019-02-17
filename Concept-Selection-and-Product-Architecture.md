@@ -26,3 +26,13 @@ Total| |45|28|27|0
 
 
 The best Concept selected is "Design 1"
+
+### 3.Justification of PUGH Chart
+
+Design Idea no.|Objectie|Score Given|Justification
+-|-|-|-
+1|Safety|9| 
+1|Efficient Collection|8|
+1|Efficient Movement|7|
+1|Efficient Crushing|6|
+1|Cost|5|
