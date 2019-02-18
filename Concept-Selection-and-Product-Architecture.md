@@ -58,7 +58,7 @@ Design Idea no.|Objectie|Score Given|Justification
 
 ![](http://i63.tinypic.com/mineic.jpg)
 
-### 5.Clustering of sub-function and functions in to sub system in glass box
+### 5.Glass box
 
 ![](http://i63.tinypic.com/2ytv09j.jpg)
 
