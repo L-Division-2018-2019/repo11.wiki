@@ -64,6 +64,29 @@ Design Idea no.|Objectie|Score Given|Justification
 
 ### 6.Identified list of subsystems
 
+Sl.no|Subsystems
+-|-
+1.|Collection of litter
+2.|crushing of litter
+
+
+## Interaction details
+Subsystem 1|Collection of litter | | |
+-|-|-|-
+Interactions|subsystem a- Movement of conveyor belt|subsystem b-collection of litter|subsystem c-disposal of waste into crusher
+Energy Interaction|1|1|0
+Data Interaction|1|0|0
+Material interaction|1|1|0
+spatial interaction|1|1|0
+
+Subsystem 2|crushing and removal of litter| | |
+-|-|-|-
+Interactions|subsystem a- crushing of litter|subsystem b-disposal into the garbage collector|subsystem c-removal of waste manually
+Energy Interaction|1|0|0
+Data Interaction|1|0|0
+Material interaction|1|1|0
+Spatial interaction|0|0|0
+
 ### 7.Functional tree Vs Component hirerarchy
 
 ![](http://i64.tinypic.com/2la95w3.png)
