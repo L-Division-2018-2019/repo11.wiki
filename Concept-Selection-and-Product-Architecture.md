@@ -103,6 +103,7 @@ Steps|User action|System Behavior
 3).|                         |Accept the  signal
 4).|                         |Confirm the signal
 5).|                         |Wireless connection built
+6).|                         |Glow The LED Light
 
 
 
@@ -114,14 +115,19 @@ Steps|User action|System Behavior
 1).|Send the signal to switch on the machine|
 2).|                                              |Accept the signal sent
 3).|                                              |Confirm the signal received
-4).|                                              |Start collecting the trash
-5).|Send the signal for motion of the machine     |
-6).|                                              |Accept the signal sent
-7).|                                              |Confirm the signal received
-8).|                                              |Collection of the garbage and sent to destruction box
-9).|Send the signal to switch off the trash cleaning machine|
-10).|                                              |Accept the signal sent
-11).|                                              |Confirm the signal received
+4).|                                              |Start the conveyor belt
+5).|                                              |Start Collecting trash
+6).|Send the signal for motion of the machine     |
+7).|                                              |Accept the signal sent
+8).|                                              |Confirm the signal received
+9).|                                              |Collection of the garbage and sent to destruction box
+10).|Send the signal to switch off the trash cleaning machine|
+11).|                                              |Accept the signal sent
+12).|                                              |Confirm the signal received
+13).|Send the signal to stop motion of machine|
+14).|                                              |Accept the signal sent
+15).|                                              |Confirm the signal received
+
 
 
 
