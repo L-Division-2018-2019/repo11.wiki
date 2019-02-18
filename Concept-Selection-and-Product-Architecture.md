@@ -38,7 +38,7 @@ Design Idea no.|Objectie|Score Given|Justification
 1|Cost|0|Both will cost around same
 2|Safety|+|It has vacuum which can suck anything but this will not it is a plus point of saftey
 2|Efficient Collection|+|Since the datum has vacuum it will suck the sand when compared to this it does not take sand
-2|Efficient Movement|7|Here it has a conveyor belt mechanism it is good where as datum has Triangle Wheels which is an plus point
+2|Efficient Movement|++|Here it has a conveyor belt mechanism it is good where as datum has Triangle Wheels which is an plus point
 2|Efficient Crushing|+|Since it has blades where as compared to compressing machine it has efficient crushing.
 2|Cost|0|Here Both will cost around same 
 3|Safety|+|It has vacuum which can suck anything but this will not it is a plus point of saftey 
@@ -55,6 +55,8 @@ Design Idea no.|Objectie|Score Given|Justification
 
 
 ### 4.Selected Design
+
+![](http://i63.tinypic.com/mineic.jpg)
 
 ### 5.Clustering of sub-function and functions in to sub system in glass box
 
