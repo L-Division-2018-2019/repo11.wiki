@@ -15,14 +15,14 @@ Cost|5
 
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 2
 -|-|-|-|-|-
-Safety|9|+|0|0|Datum
+Safety|9|+|+|+|Datum
 Efficient Collection|8|++|+|+|Datum
 Efficient Movement|7|+|++|++|Datum
 Efficient Crushing|6|++|+|0|Datum
 Cost|5|0|0|+|Datum
-Score+|0 |45|28|27|0
+Score+|0 |45|37|36|0
 Score-| 0|0|0|0|0
-Total| |45|28|27|0
+Total| |45|37|36|0
 
 
 The best Concept selected is "Design 1"
@@ -31,26 +31,22 @@ The best Concept selected is "Design 1"
 
 Design Idea no.|Objectie|Score Given|Justification
 -|-|-|-
-1|Safety|9| 
-1|Efficient Collection|8|
-1|Efficient Movement|7|
-1|Efficient Crushing|6|
-1|Cost|5|
-2|Safety|9| 
-2|Efficient Collection|8|
-2|Efficient Movement|7|
-2|Efficient Crushing|6|
-2|Cost|5|
-3|Safety|9| 
-3|Efficient Collection|8|
-3|Efficient Movement|7|
-3|Efficient Crushing|6|
-3|Cost|5|
-4|Safety|9| 
-4|Efficient Collection|8|
-4|Efficient Movement|7|
-4|Efficient Crushing|6|
-4|Cost|5|
+1|Safety|+|It has vacuum which can suck anything but this will not it is a plus point 
+1|Efficient Collection|++|Since the datum has vacuum it will suck the sand when compared to this it does not take sand
+1|Efficient Movement|+|Since this has wide tyres where as datum has Triangle Wheels which is an plus point
+1|Efficient Crushing|++|Since it has blades where as compared to compressing machine it has efficient crushing.
+1|Cost|0|Both will cost around same
+2|Safety|+|It has vacuum which can suck anything but this will not it is a plus point of saftey
+2|Efficient Collection|+|Since the datum has vacuum it will suck the sand when compared to this it does not take sand
+2|Efficient Movement|7|Here it has a conveyor belt mechanism it is good where as datum has Triangle Wheels which is an plus point
+2|Efficient Crushing|+|Since it has blades where as compared to compressing machine it has efficient crushing.
+2|Cost|0|Here Both will cost around same 
+3|Safety|+|It has vacuum which can suck anything but this will not it is a plus point of saftey 
+3|Efficient Collection|+|Since the datum has vacuum it will suck the sand when compared to this it does not take sand
+3|Efficient Movement|++|Here it has a conveyor belt mechanism it is good where as datum has Triangle Wheels which is an plus point
+3|Efficient Crushing|0|Here they both have same mechanism
+3|Cost|+|This will cost less compared to previous one.
+
 
 
 
