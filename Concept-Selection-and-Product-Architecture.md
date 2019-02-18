@@ -31,17 +31,17 @@ The best Concept selected is "Design 1"
 
 Design Idea no.|Objectie|Score Given|Justification
 -|-|-|-
-1|Safety|+|It has vacuum which can suck anything but this will not it is a plus point 
+1|Safety|+|It has vacuum which can suck anything but, this will not, it is a plus point 
 1|Efficient Collection|++|Since the datum has vacuum it will suck the sand when compared to this it does not take sand
-1|Efficient Movement|+|Since this has wide tyres where as datum has Triangle Wheels which is an plus point
+1|Efficient Movement|+|Since this has wide tyres where as datum has Triangle Wheels which is a plus point
 1|Efficient Crushing|++|Since it has blades where as compared to compressing machine it has efficient crushing.
 1|Cost|0|Both will cost around same
-2|Safety|+|It has vacuum which can suck anything but this will not it is a plus point of saftey
+2|Safety|+|It has vacuum which can suck anything but, this will not, it is a plus point of saftey.
 2|Efficient Collection|+|Since the datum has vacuum it will suck the sand when compared to this it does not take sand
 2|Efficient Movement|++|Here it has a conveyor belt mechanism it is good where as datum has Triangle Wheels which is an plus point
 2|Efficient Crushing|+|Since it has blades where as compared to compressing machine it has efficient crushing.
 2|Cost|0|Here Both will cost around same 
-3|Safety|+|It has vacuum which can suck anything but this will not it is a plus point of saftey 
+3|Safety|+|It has vacuum which can suck anything but this will not, it is a plus point of saftey 
 3|Efficient Collection|+|Since the datum has vacuum it will suck the sand when compared to this it does not take sand
 3|Efficient Movement|++|Here it has a conveyor belt mechanism it is good where as datum has Triangle Wheels which is an plus point
 3|Efficient Crushing|0|Here they both have same mechanism
@@ -67,7 +67,7 @@ Design Idea no.|Objectie|Score Given|Justification
 Sl.no|Subsystems
 -|-
 1.|Collection of litter
-2.|crushing of litter
+2.|Crushing of litter
 
 
 ## Interaction details
