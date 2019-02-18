@@ -156,4 +156,4 @@ Desgins|Wireless connections|Collection of garbage|Destruction of garbage
 
 ### Design 4.
 
-http://i63.tinypic.com/auxzs1.jpg
+![](http://i63.tinypic.com/auxzs1.jpg)
