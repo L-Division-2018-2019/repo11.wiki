@@ -99,7 +99,8 @@ Steps|User action|System Behavior
 9).|Send the signal to switch off the machine of crushing|
 10).|                                              |Accept the signal sent
 11).|                                              |Confirm the signal received
-12).|Remove the Garbage manually
+12).|                                              |Blink the light once the garbage bin is full
+13).|Remove the Garbage manually
 
 
 
