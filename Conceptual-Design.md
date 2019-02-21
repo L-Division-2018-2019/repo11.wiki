@@ -36,7 +36,9 @@ INPUT|OUTPUT
 
 3) Destroy the waste collected in the robot.
 
-4) Make a even level surface of sand after collecting the garbage
+4) Make a even level surface of sand after collecting the garbage.
+
+5)After the garbage collector is filled the machine will indicate the user by blinking an led light.
 
 
 
