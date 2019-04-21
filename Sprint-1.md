@@ -1,5 +1,5 @@
 #  Building phase:-
-###  Subsystem name:moment and levelling
+###  Subsystem name: moment and levelling
 
 Things required:
 
@@ -39,7 +39,7 @@ This forms the base length to which holes of diameter   mm are drilled at the en
 
 
 
-### Subsystem integration:
+### Subsystem integration:-
 One 1st base length piece and the other 1st base width piece are joined together by using L clamps, that 1st base width is joined with the another 2ndbase length piece using Lclamps,Finally the remaining 2nd base width piece is joined with the 1st base length piece and 2nd base length piece. Litter box is built by joining the the walls of the litter box with glue such that the walls with same dimension are placed opposite with respect to the base. The metal sheet is attached at the back end of the base with hot glue. 
 
 
@@ -52,9 +52,9 @@ One 1st base length piece and the other 1st base width piece are joined together
 
 
 
-### system interaction
+### system interaction:-
 * Data interaction:From Arduino to DC motors to move the bot.
 * Material interaction:-
 * Energy interaction:Electrical energy to mechanical energy.
-# Testing phase
+# Testing phase:-
 The two DC motors are controlled by the bluetooth module.To move the bot to the front,all the wheels rotate towards the front side,to move back all the wheels rotate towards back ,to move left only the right side wheels rotate and to move right only the left side wheels rotate.As the bot moves ,the metal sheet attached at the rear end will seewp the sand and convert the uneven sand surface as smooth sand surface.
