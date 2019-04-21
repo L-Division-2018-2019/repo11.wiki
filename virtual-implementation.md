@@ -19,7 +19,9 @@ Crusher
 Flowchart of subsystem - collection and crushing
 
 ![](http://i68.tinypic.com/16jhc1z.jpg)
-                        Virtual integration
+
+               Virtual integration
+
                Assembly
 ![](http://i66.tinypic.com/md2n3d.jpg)
     Flowchart
