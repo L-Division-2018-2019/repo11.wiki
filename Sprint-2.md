@@ -1,5 +1,5 @@
 # Building phase:-
-### Subsystem Name:Collection and crushing
+### Subsystem Name: Collection and crushing
 Fabrication plan:-
 1. PVC pipes
 2. Nylon rod
