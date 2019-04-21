@@ -22,3 +22,5 @@ Flowchart of subsystem - collection and crushing
                         Virtual integration
                Assembly
 ![](http://i66.tinypic.com/md2n3d.jpg)
+    Flowchart
+![](http://i64.tinypic.com/259hcv9.jpg)
