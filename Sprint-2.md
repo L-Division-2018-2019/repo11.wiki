@@ -6,6 +6,7 @@ Fabrication plan:
 3. Cushion cover
 4. Crusher blade
 5. DC motor
+6. Metal strips
 
 
 
@@ -26,3 +27,6 @@ The foam sheet is cut into 2 pieces of dimension   *   inches each and joined ve
 * Data interaction:From Arduino to DC motor at the Driving pulley and to the crusher.
 * Material interaction:Waste is tranferred from the conveyor belt to the crusher.
 * Energy interaction:Electrical energy is converted to mechanical energy.
+
+# Testing phase:
+The DC motors attached to the nylon rod starts to rotate and the conveyor belt begins to move, when the plates attached to the belt touches the ground they carry the garbage along with them as the conveyor moves further,the plate reaches the topmost part of the conveyor and when it turns the garbage is thrown into the litter box. In the litter box the crusher is rotating which crushes the garbage which is thrown into the litter box.
