@@ -5,6 +5,8 @@
 ![](<a href="http://tinypic.com?ref=wirhmq" target="_blank"><img src="http://i68.tinypic.com/wirhmq.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
        Leveller
 ![](http://i66.tinypic.com/1zccv40.jpg)
+    Flowchart
+![](http://i66.tinypic.com/2cs7x9s.jpg)
     Circuit diagram
 ![](http://i64.tinypic.com/2li93xw.jpg)
 2] Subsystem-2 collection and crushing
@@ -30,4 +32,6 @@ Circuit diagram
 ![](http://i64.tinypic.com/259hcv9.jpg)
   Circuit diagram
 ![](http://i66.tinypic.com/2drrlp5.jpg)
+ Bill of materials
+
 
