@@ -15,12 +15,12 @@ Fabrication plan:-
 
 
 ### Process:-
-The foam sheet is cut into 2 pieces of dimension   *   inches each and joined vertically to the base length using L clamps. Holes of diameter   *   inches are drilled to both base length pieces in order to attach the nylon rod and the pipes which act as pulleys.Holes of diameter   mm is drilled at the base of the litter box to fix the crusher.
+The foam sheet is cut into 2 pieces of dimension 5  * 10  inches each and joined vertically to the base length using L clamps. Holes of diameter  5 mm are drilled to both base length pieces in order to attach the nylon rod and the pipes which act as pulleys.Holes of diameter  5 mm is drilled at the base of the litter box to fix the crusher.
 
 
 
 ### Subsystem integration:-
- The DC motor is attached to the nylon rod which acts as a driving pulley and and the PVC pipes are attached to other two holes drilled.Metal strips of length    cm are taken and bent at the middle to attach the one end to the surface of the conveyor belt and the other to lift the waste. These bent metal strips are attached to the perforated metal sheet of suitable size using hot glue which forms the excavating plates.The cushion cover acts as a belt to which the garbage lifting plates are attached to it in order to lift the waste from the ground and carry the waste to the litter box where it is crushed.
+ The DC motor is attached to the nylon rod which acts as a driving pulley and and the PVC pipes are attached to other two holes drilled.Metal strips of length    6 cm are taken and bent at the middle to attach the one end to the surface of the conveyor belt and the other to lift the waste. These bent metal strips are attached to the perforated metal sheet of suitable size using hot glue which forms the excavating plates.The cushion cover acts as a belt to which the garbage lifting plates are attached to it in order to lift the waste from the ground and carry the waste to the litter box where it is crushed.
 
 
 
