@@ -3,7 +3,7 @@
 Fabrication plan:-
 1. PVC pipes       -       2
 2. Nylon rod       -       1
-3. Cushion cover   -       1(70 * 20)
+3. Cushion cover   -       1(70 * 20 cm)
 4. Crusher blade   -       1
 5. DC motor        -       2(45 rpm and 30 rpm)
 6. Metal strips    -       2
