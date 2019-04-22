@@ -41,7 +41,7 @@ Circuit diagram
 ![](http://i66.tinypic.com/md2n3d.jpg)
 
     Flowchart
-![](http://i64.tinypic.com/259hcv9.jpg)
+![](http://i68.tinypic.com/aa83yg.jpg)
 
   Circuit diagram
 ![](http://i66.tinypic.com/2drrlp5.jpg)
