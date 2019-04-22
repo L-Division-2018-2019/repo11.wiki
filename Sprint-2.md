@@ -1,13 +1,13 @@
 # Building phase:-
 ### Subsystem Name: Collection and crushing
 Fabrication plan:-
-1. PVC pipes
-2. Nylon rod
-3. Cushion cover
-4. Crusher blade
-5. DC motor
-6. Metal strips
-7. Perforated metal sheet
+1. PVC pipes       -       2
+2. Nylon rod       -       1
+3. Cushion cover   -       1(70 * 20)
+4. Crusher blade   -       1
+5. DC motor        -       2(45 rpm and 30 rpm)
+6. Metal strips    -       2
+7. Perforated metal sheet -1
 
 
 
