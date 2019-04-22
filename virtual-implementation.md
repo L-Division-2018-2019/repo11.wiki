@@ -45,7 +45,7 @@ Circuit diagram
 ![](https://i.postimg.cc/5t2vRD3F/ppt555.jpg)
 
   Circuit diagram
-![](https://i.postimg.cc/8kmp7sDN/ppt999.jpg)
+![](https://i.postimg.cc/5tjV3Hpv/ppt-circuit.jpg)
 
  Bill of materials
 ![](https://i.postimg.cc/SQg009k2/ppt123.jpg)
