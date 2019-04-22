@@ -20,7 +20,7 @@ The foam sheet is cut into 2 pieces of dimension   *   inches each and joined ve
 
 
 ### Subsystem integration:-
- The DC motor is attached to the nylon rod which acts as a driving pulley and and the PVC pipes are attached to other two holes drilled.Metal strips of length    cm are taken and bent at the middle to attach the one end to the surface of the conveyor belt and the other to lift the waste. These bent metal strips are attached to the perforated metal sheet of suitable size using hot glue.The cushion cover acts as a belt to which the garbage lifting plates are attached to it in order to lift the waste from the ground and carry the waste to the litter box where it is crushed.
+ The DC motor is attached to the nylon rod which acts as a driving pulley and and the PVC pipes are attached to other two holes drilled.Metal strips of length    cm are taken and bent at the middle to attach the one end to the surface of the conveyor belt and the other to lift the waste. These bent metal strips are attached to the perforated metal sheet of suitable size using hot glue which forms the excavating plates.The cushion cover acts as a belt to which the garbage lifting plates are attached to it in order to lift the waste from the ground and carry the waste to the litter box where it is crushed.
 
 
 
@@ -30,4 +30,4 @@ The foam sheet is cut into 2 pieces of dimension   *   inches each and joined ve
 * Energy interaction:Electrical energy is converted to mechanical energy.
 
 # Testing phase:-
-The DC motors attached to the nylon rod starts to rotate and the conveyor belt begins to move, when the plates attached to the belt touches the ground they carry the garbage along with them as the conveyor moves further,the plate reaches the topmost part of the conveyor and when it turns the garbage is thrown into the litter box. In the litter box the crusher is rotating which crushes the garbage which is thrown into the litter box.
+The DC motors attached to the nylon rod starts to rotate and the conveyor belt begins to move, when the excavating plates attached to the belt touches the ground they carry the garbage along with them as the conveyor moves further,the plate reaches the topmost part of the conveyor and when it turns the garbage is thrown into the litter box. In the litter box the crusher is rotating which crushes the garbage which is thrown into the litter box.
