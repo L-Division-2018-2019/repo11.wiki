@@ -1,0 +1,1 @@
+Beaches attract fun-seekers and vacationers and, with them, disposable items which are left scattered on the shoreline, often embedded in the sand. The tides also bring in undesirable substances and debris which make the seashores unhygienic.
