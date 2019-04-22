@@ -4,49 +4,50 @@
 
 
         Base
-![](<a href="http://tinypic.com?ref=wirhmq" target="_blank"><img src="http://i68.tinypic.com/wirhmq.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+![](https://i.postimg.cc/D0W2Xw5c/Assembly44-ipt.jpg)
 
        Leveller
-![](http://i66.tinypic.com/1zccv40.jpg)
+
+![](https://i.postimg.cc/CMJPZ4fJ/levellerfinal.jpg)
 
     Flowchart
-![](http://i66.tinypic.com/2cs7x9s.jpg)
+![](https://i.postimg.cc/Wbg7G6dQ/flowchart333.jpg)
 
     Circuit diagram
-![](http://i64.tinypic.com/2li93xw.jpg)
+![](https://i.postimg.cc/7YhkbhbG/ppt1010.jpg)
 
 2] Subsystem-2 collection and crushing
 
       Conveyor belt
-![](http://i66.tinypic.com/of3srn.jpg)
+![](https://i.postimg.cc/SKyVN2NH/conveyorbeltfinal.jpg)
 
 Litter box
-![](http://i67.tinypic.com/2j4axog.jpg)
+![](https://i.postimg.cc/sD4TF435/squarelitterbox.jpg)
 
 Crusher
 
-![](http://i64.tinypic.com/1f7g5e.jpg)
+![](https://i.postimg.cc/k5b8C7WL/crusherblade.jpg)
 
 
 Flowchart of subsystem - collection and crushing
 
-![](http://i68.tinypic.com/16jhc1z.jpg)
+![](https://i.postimg.cc/76XSsm3L/beachcleaningrobot-2-2-1.jpg)
 
 Circuit diagram
-![](http://i68.tinypic.com/2ujtgdw.jpg)
+![](https://i.postimg.cc/0ynL9q05/Circuit-connections-for-conveyor-belt-and-garbage-crusher.jpg)
 
                         Virtual integration
 
                Assembly
-![](http://i66.tinypic.com/md2n3d.jpg)
+![](https://i.postimg.cc/Nf2rmgzF/Assemblyexploration.jpg)
 
     Flowchart
-![](http://i68.tinypic.com/aa83yg.jpg)
+![](https://i.postimg.cc/5t2vRD3F/ppt555.jpg)
 
   Circuit diagram
-![](http://i66.tinypic.com/2drrlp5.jpg)
+![](https://i.postimg.cc/8kmp7sDN/ppt999.jpg)
 
  Bill of materials
-![](http://i66.tinypic.com/2d036u.jpg)
+![](https://i.postimg.cc/SQg009k2/ppt123.jpg)
 
 
