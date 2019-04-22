@@ -3,12 +3,12 @@
 
 Things required:
 
-1. Foam sheet
-2. Metal sheet
-3. screws and nuts
-4. L clamps
-5. Wheels
-6. DC motors
+1. Foam sheet  - 10mm thickness
+2. Metal sheet  -
+3. screws and nuts   -
+4. L clamps  -
+5. Wheels   - 4
+6. DC motors  - 4
 
 
 
@@ -32,8 +32,8 @@ Things required:
 
 ### Process:-
 
-The foam sheet is cut into 2 pieces of size  *  inches each and another   *   inches each to build the base.
-This forms the base length to which holes of diameter   mm are drilled at the end side of the sheets in order to fix the DC motors to which wheels are attached. The foam sheet is cut into 2 pieces of size   *    inches which forms the base width.To build the litter box,2 pieces of size   *  inches are cut which will form the opposite walls of the litter box and another two pieces of the foam sheet which will form the other opposite walls of the litter box.Fnally the base of the litter box is formed by cutting the  foam sheet into piece of    *     inches size.The metal sheet is cut into the size of    *   .
+The foam sheet is cut into 2 pieces of size 25*5 inches each and another   18*5  inches each to build the base.
+The foam sheet of size 25*5 inches size forms the base length to which holes of diameter 5mm are drilled at the end side of the sheets in order to fix the DC motors to which wheels are attached. The foam sheet which is cut into 2 pieces of size   18*5    inches forms the base width.To build the litter box,2 pieces of size   16*5  inches are cut which will form the opposite walls of the litter box and another two pieces of the foam sheet of size 5*5 inches which will form the other opposite walls of the litter box.Finally the base of the litter box is formed by cutting the  foam sheet into piece of    16*5   inches size.The metal sheet is cut into the size of    18*8 in order to build the leveller  .
 
 
 
