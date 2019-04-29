@@ -42,6 +42,45 @@ The foam sheet of size 25 * 5 inches size forms the base length to which holes o
 ### Subsystem integration:-
 One 1st base length piece and the other 1st base width piece are joined together by using L clamps, that 1st base width is joined with the another 2ndbase length piece using Lclamps,Finally the remaining 2nd base width piece is joined with the 1st base length piece and 2nd base length piece. The metal sheet is attached at the back end of the base with hot glue. 
 
+### Arduino Code
+
+* if(Serial.available()){
+*   t=Serial.read();
+*   Serial.println(t);
+* }
+* if(t=='1'){//move forward
+*   digitalWrite(13,HIGH);
+*   digitalWrite(12,LOW);
+*   digitalWrite(11,HIGH);
+*   digitalWrite(10,LOW);
+* }
+* else if(t=='2'){//move reverse
+*  digitalWrite(13,LOW);
+*  digitalWrite(12,HIGH);
+*  digitalWrite(11,LOW);
+*  digitalWrite(10,HIGH);
+* }
+* else if(t=='3'){//turn right
+*   digitalWrite(13,LOW);
+*   digitalWrite(12,LOW);
+
+*   digitalWrite(11,HIGH);
+*   digitalWrite(10,LOW);
+* }
+* else if (t=='4'){//turn left
+*   digitalWrite(13,HIGH);
+*   digitalWrite(12,LOW);
+*   digitalWrite(11,LOW);
+*   digitalWrite(10,LOW);
+* }
+* else if(t=='5'){//stop
+*   digitalWrite(13,LOW);
+*   digitalWrite(12,LOW);
+*   digitalWrite(11,LOW);
+*   digitalWrite(10,LOW);
+* }
+* delay(100);
+
 
 
 
@@ -58,3 +97,4 @@ One 1st base length piece and the other 1st base width piece are joined together
 * Energy interaction:Electrical energy to mechanical energy.
 # Testing phase:-
 The two DC motors are controlled by the bluetooth module.To move the bot to the front,all the wheels rotate towards the front side,to move back all the wheels rotate towards back ,to move left only the right side wheels rotate and to move right only the left side wheels rotate.As the bot moves ,the metal sheet attached at the rear end will sweep the sand and convert the uneven sand surface as smooth sand surface.
+
