@@ -3,12 +3,14 @@
 1]Subsystem -1 moment and levelling
 
 
-        Base
+        
 ![](https://i.postimg.cc/D0W2Xw5c/Assembly44-ipt.jpg)
+       Figure 1:base
 
-       Leveller
-
+       
 ![](https://i.postimg.cc/CMJPZ4fJ/levellerfinal.jpg)
+      Figure1:Leveller
+
 
     Flowchart
 ![](https://i.postimg.cc/Wbg7G6dQ/flowchart333.jpg)
@@ -18,15 +20,16 @@
 
 2] Subsystem-2 collection and crushing
 
-      Conveyor belt
-![](https://i.postimg.cc/SKyVN2NH/conveyorbeltfinal.jpg)
+      ![](https://i.postimg.cc/SKyVN2NH/conveyorbeltfinal.jpg)
+          Figure3:conveyor belt
 
-Litter box
 ![](https://i.postimg.cc/sD4TF435/squarelitterbox.jpg)
+         Figure4:Litter box
 
-Crusher
+
 
 ![](https://i.postimg.cc/k5b8C7WL/crusherblade.jpg)
+       Figure5:Crusher
 
 
 Flowchart of subsystem - collection and crushing
@@ -37,9 +40,9 @@ Circuit diagram
 ![](https://i.postimg.cc/0ynL9q05/Circuit-connections-for-conveyor-belt-and-garbage-crusher.jpg)
 
                         Virtual integration
+![](https://i.postimg.cc/Nj1hG25K/Assemblyexploration2.png)
 
-               Assembly
-![](https://i.postimg.cc/Nf2rmgzF/Assemblyexploration.jpg)
+                                Figure6:overall assembly
 
     Flowchart
 ![](https://i.postimg.cc/5t2vRD3F/ppt555.jpg)
