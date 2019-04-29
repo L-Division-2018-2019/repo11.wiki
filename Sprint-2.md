@@ -45,6 +45,8 @@ The foam sheet is cut into 2 pieces of dimension 5  * 10  inches each and joined
 *   digitalWrite(7,HIGH);
 *   digitalWrite(6,LOW);
 * }
+### Image
+![](https://i.postimg.cc/NM39sYvQ/WP-20190429-12-46-05-Pro.jpg)
 
 
 
