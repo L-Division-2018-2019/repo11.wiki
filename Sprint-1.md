@@ -80,7 +80,7 @@ One 1st base length piece and the other 1st base width piece are joined together
 *   digitalWrite(10,LOW);
 * }
 * delay(100);
-### Image
+### Image of sprint-movement and levelling
 ![](https://i.postimg.cc/500qYfrv/WP-20190429-12-46-36-Pro.jpg)
 
 
